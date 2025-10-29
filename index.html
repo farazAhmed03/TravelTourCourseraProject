@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Box Icon CDN -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <a href="" class="Logo">
+            <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABcAAAAXCAYAAADgKtSgAAACAElEQVR4AezUS8gNYRzH8UGRlIVLpITYKLmtXBfY2FAWLrGwkoWFjduClCS5hUjJBkmJ5BoWLMhlIYoURUmWFNlZ8PktzrznzDnTO5t3955+3/n/n2f+85vn/OeZGVoM4G/QfLbuDkOH6toyRNV2LELXReZamib5iLP4iqkoVWe+WcVGbMFrPMMxrMV0RBMdHuIgluIK1qNUnXkK/jqcwFyswQsswXX8wCvsxWWMwHK8Q6k684sqjuAoYrpKvIe0ap44BctwDSORc3fE+yhVZ/5PxW2sxCbMxHvkn0wS/+ALohsOWfEBsUN15u1FMdlpYjW2Ia0RSuVmaU050UqamKc2uyIPb5dBWjFWzJxQpG0LklTpZT5D0T5swBxk/FQ8iVMYj4xzE2nx0mEhulQ1n6AixYnr5FfxAWdwHFnxY/ES8iCzkxqvfLiLQnbDBfksZHxYHIMnyA0zzvmtxp+Qc+PEDlVX/s3ZybiFHcjDzEOUFucc7uIQoqw+L9Uog56rr5qrK345ZFV5KRbL9yPt+C1+Rks/JWlR3uSYd/W9l7lrSn2X3UQM3ojz0a4sIv8s/e+3Le0XtvLs4Xxj3prI7hFKPZI9QFZ9XuxQfytPcT5aoyXZLc/FqvaYWIF84IQ+NTFPdXZFdsnuDJrS1Dxv52mm+eYIzdTUvJlbpWpAzf8DAAD//1WhLbIAAAAGSURBVAMA6vFXL+WNJR8AAAAASUVORK5CYII="
+                alt="">
+            <span>Travel</span>
+        </a>
+
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li class="nav-items"><a href="#home" class="items">Home</a></li>
+                <li class="nav-items"><a href="#about" class="items">About us</a></li>
+                <li class="nav-items"><a href="#contact" class="items">Contact Us</a></li>
+            </ul>
+        </nav>
+
+        <div class="search-bar">
+            <input type="text" placeholder="Search">
+            <i class='bx bx-search'></i>
+            <button>Search</button>
+            <button>Clear</button>
+        </div>
+
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="social-icons">
+            <a href="#" class="social-link"><i class='bx bxl-twitter'></i></a>
+            <a href="#" class="social-link"><i class='bx bxl-facebook'></i></a>
+            <a href="#" class="social-link"><i class='bx bxl-instagram'></i></a>
+            <a href="#" class="social-link"><i class='bx bxl-youtube'></i></a>
+        </div>
+
+        <div class="hero-content">
+            <h1 class="hero-title">
+                EXPLORE<br>
+                DREAM<br>
+                DESTINATION
+            </h1>
+            <p class="hero-description">
+                It encourages exploration of unfamiliar territories, embracing diverse cultures and landscapes, while
+                pursuing the desired destination that captivates the heart and ignites a sense of wonder.
+            </p>
+            <button class="book-btn">BOOK NOW</button>
+        </div>
+
+        <div class="search-notification">
+            Please enter a valid search query
+        </div>
+    </section>
+
+
+    <!-- Search Results Section -->
+    <section class="search-results" id="searchResults">
+        <div class="time-card" id="timeCard" style="display: none;">
+            <h2 class="current-time" id="currentTime">Current Local Time (America/Toronto): 6:21:55 AM</h2>
+
+            <div class="city-card">
+                <img src="" alt="City Image" class="city-image" id="cityImage">
+                <div class="city-info">
+                    <h3 class="city-name" id="cityName">Toronto, Canada</h3>
+                    <p class="city-description" id="cityDescription">
+                        A diverse and cosmopolitan city, Toronto is known for its iconic CN Tower, cultural events, and
+                        diverse neighborhoods.
+                    </p>
+                    <button class="visit-btn">Visit</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section class="about-section" id="about">
+        <div class="about-container">
+            <h1 class="about-title">ABOUT US</h1>
+
+            <div class="about-description">
+                <p>Welcome to Our Company! We are a team of passionate individuals dedicated to providing excellent
+                    services/products to our customers. Our mission is to <strong>provide the best experience</strong>
+                    for people traveling to different destinations around the world.</p>
+                <p>Our values include integrity, innovation, customer satisfaction, and teamwork. We believe in
+                    <strong>putting our customers first</strong> and <strong>working together</strong> to achieve our
+                    goals.
+                </p>
+                <p>Feel free to explore our website to learn more about what we offer!</p>
+            </div>
+
+
+            <div class="team-cards">
+                <h2 class="team-title">Our<br>Team</h2>
+
+                <div class="team-card">
+                    <div class="team-icon">
+                        <i class='bx bxs-user'></i>
+                    </div>
+                    <h3 class="team-name">John Doe</h3>
+                    <p class="team-description">John is responsible for...</p>
+                    <button class="team-btn">CEO</button>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-icon">
+                        <i class='bx bxs-user'></i>
+                    </div>
+                    <h3 class="team-name">Celina Thomas</h3>
+                    <p class="team-description">Celina Thomas is responsible for...</p>
+                    <button class="team-btn">Team Lead</button>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-icon">
+                        <i class='bx bxs-user'></i>
+                    </div>
+                    <h3 class="team-name">Mike Tysen</h3>
+                    <p class="team-description">Mike Tysen is responsible for...</p>
+                    <button class="team-btn">Delivery Head</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Company History Section -->
+    <!-- Company History & Location Section -->
+    <section class="history-location-section">
+        <div class="history-location-container">
+            <div class="history-content">
+                <h1 class="history-title">Company History</h1>
+                <p class="history-description">
+                    Founded in 2018 by avid travelers, our journey began with a vision to simplify travel planning by
+                    offering personalized recommendations tailored to individual preferences. Starting as a passion
+                    project, our commitment to curating unique travel experiences led to the official launch of our
+                    platform.
+                </p>
+                <p class="history-description">
+                    As a team enthusiastic about exploring the world, Over the years, we've evolved into a trusted hub,
+                    leveraging cutting-edge technology and expert insights to provide tailored destination suggestions
+                    that resonate with diverse travelers.
+                </p>
+            </div>
+
+            <div class="location-content">
+                <h2 class="location-title">Our Location</h2>
+
+                <div class="location-images">
+                    <div class="location-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=800"
+                            alt="New York City" class="location-img">
+                    </div>
+                    <div class="location-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1517935706615-2717063c2225?w=800" alt="Toronto City"
+                            class="location-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Us Section -->
+    <section class="contact-section" id="contact">
+        <div class="contact-container">
+            <div class="contact-left">
+                <h1 class="contact-title">CONTACT US</h1>
+                <p class="contact-subtitle">Get in touch</p>
+            </div>
+
+            <div class="contact-right">
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="6" required></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Submit</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+
+    <script src="./index.js"></script>
+</body>
+
+</html>
